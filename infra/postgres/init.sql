@@ -1,0 +1,7 @@
+CREATE DATABASE auth_db;
+CREATE DATABASE employee_db;
+CREATE DATABASE absence_db;
+CREATE DATABASE payroll_db;
+CREATE DATABASE recruitment_db;
+CREATE DATABASE reports_db;
+CREATE DATABASE n8n_db;
